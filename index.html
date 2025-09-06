@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark-blue">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --color-primary: #3B82F6; /* Default accent */
+      }
+      html.theme-dark-blue {
+        --color-background: #0B1120;
+        --color-surface: #171F2A;
+        --color-text-main: #FFFFFF;
+        --color-text-secondary: #9CA3AF;
+        --color-border: #374151;
+      }
+      html.theme-light-solaris {
+        --color-background: #F3F4F6;
+        --color-surface: #FFFFFF;
+        --color-text-main: #111827;
+        --color-text-secondary: #4B5563;
+        --color-border: #D1D5DB;
+      }
+       html.theme-crimson-night {
+        --color-background: #120B13;
+        --color-surface: #1E121F;
+        --color-text-main: #F2E9F3;
+        --color-text-secondary: #A39DA4;
+        --color-border: #4A3A4B;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: 'var(--color-background)',
+              surface: 'var(--color-surface)',
+              primary: 'var(--color-primary)',
+              'text-main': 'var(--color-text-main)',
+              'text-secondary': 'var(--color-text-secondary)',
+              'border-color': 'var(--color-border)',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2"
+  }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-text-main font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
